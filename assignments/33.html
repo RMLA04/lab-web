@@ -1,0 +1,21 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Assignment 33 — Accessible Form</title>
+</head>
+
+<body>
+    <h1>Accessible Form</h1>
+    <form>
+        <label for="fn">Full name</label>
+        <input id="fn" aria-required="true" name="fullname">
+        <label for="email">Email</label>
+        <input id="email" type="email" aria-describedby="emailHelp">
+        <div id="emailHelp">We'll never share your email.</div>
+        <button type="submit">Send</button>
+    </form>
+</body>
+
+</html>

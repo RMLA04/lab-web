@@ -1,0 +1,26 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Assignment 60 — Drag & Drop (Accessible)</title>
+    <style>
+        .drop {
+            width: 200px;
+            height: 120px;
+            border: 2px dashed #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Drag & Drop</h1>
+    <div draggable="true" id="drag" style="padding:8px;border:1px solid #ccc;display:inline-block">Drag me</div>
+    <div id="drop" class="drop" aria-label="Drop zone">Drop here</div>
+    <script>const drag = document.getElementById('drag'), drop = document.getElementById('drop'); drag.addEventListener('dragstart', e => e.dataTransfer.setData('text/plain', 'dragged')); drop.addEventListener('dragover', e => e.preventDefault()); drop.addEventListener('drop', e => { e.preventDefault(); drop.textContent = 'Dropped!' })</script>
+</body>
+
+</html>

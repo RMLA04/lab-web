@@ -1,0 +1,32 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Assignment 54 — Dark Mode Toggle</title>
+    <style>
+        :root {
+            --bg: #fff;
+            --text: #111
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+            font-family: Arial
+        }
+
+        .dark {
+            --bg: #021018;
+            --text: #e6eef6
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Dark Mode</h1>
+    <button id="t">Toggle</button>
+    <script>document.getElementById('t').onclick = () => document.body.classList.toggle('dark');</script>
+</body>
+
+</html>

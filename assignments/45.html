@@ -1,0 +1,28 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Assignment 45 — Multi-step Form</title>
+    <style>
+        .step {
+            display: none
+        }
+
+        .step.active {
+            display: block
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Multi-step Form (demo)</h1>
+    <form id="ms">
+        <div class="step active"><label>First: <input></label><button type="button" id="next">Next</button></div>
+        <div class="step"><label>Second: <input></label><button type="button" id="prev">Prev</button><button
+                type="submit">Finish</button></div>
+    </form>
+    <script>const steps = document.querySelectorAll('.step'); document.getElementById('next').onclick = () => { steps[0].classList.remove('active'); steps[1].classList.add('active') }; document.getElementById('prev').onclick = () => { steps[1].classList.remove('active'); steps[0].classList.add('active') }; document.getElementById('ms').onsubmit = e => { e.preventDefault(); alert('Submitted (demo)') };</script>
+</body>
+
+</html>

@@ -1,0 +1,19 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Assignment 46 — Custom Video Player</title>
+</head>
+
+<body>
+    <h1>Custom Video Controls</h1>
+    <video id="v" width="480" src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"></video>
+    <div>
+        <button onclick="v.play()">Play</button>
+        <button onclick="v.pause()">Pause</button>
+        <label>Volume <input type="range" min="0" max="1" step="0.1" oninput="v.volume=this.value"></label>
+    </div>
+</body>
+
+</html>

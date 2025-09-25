@@ -1,0 +1,20 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Assignment 58 — Infinite Scroll (demo)</title>
+    <style>
+        body {
+            font-family: Arial
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Infinite Scroll (demo)</h1>
+    <div id="list"></div>
+    <script>let i = 0; const list = document.getElementById('list'); function add() { for (let k = 0; k < 10; k++) { const d = document.createElement('div'); d.textContent = 'Item ' + (++i); d.style.padding = '8px'; list.appendChild(d) } } add(); window.addEventListener('scroll', () => { if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 100) { add() } })</script>
+</body>
+
+</html>

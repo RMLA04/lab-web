@@ -1,0 +1,29 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Assignment 49 — CSS Loading Animation</title>
+    <style>
+        .loader {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            background: linear-gradient(90deg, #60a5fa, #06b6d4)
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg)
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Loading Animation</h1>
+    <div class="loader"></div>
+</body>
+
+</html>

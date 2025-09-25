@@ -1,0 +1,26 @@
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Assignment 44 — Accessible Accordion</title>
+    <style>
+        .acc {
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            padding: 8px;
+            margin-bottom: 8px
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Accordion</h1>
+    <div class="acc">
+        <button aria-expanded="false">Section 1</button>
+        <div hidden>Hidden content 1</div>
+    </div>
+    <script>document.querySelectorAll('.acc button').forEach(b => b.addEventListener('click', () => { const ex = b.getAttribute('aria-expanded') === 'true'; b.setAttribute('aria-expanded', String(!ex)); b.nextElementSibling.hidden = ex; }));</script>
+</body>
+
+</html>
